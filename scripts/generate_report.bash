@@ -2,6 +2,7 @@
 
 target_dir=${1:-data}
 latency_limit=500
+var=dgghfgh
 
 if [[ ! -d "$target_dir" ]]; then
     echo "Error: Directory '$target_dir' does not exist" >&2
