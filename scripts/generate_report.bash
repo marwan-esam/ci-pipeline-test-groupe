@@ -60,7 +60,7 @@ for service in "${!req_count[@]}"; do
         tag="[OK]"
     fi
 
-    echo "- ${service} : $reqs requests ($errs errors) $tag"
+    echo "- ${service}: $reqs requests ($errs errors) $tag"
 done
 
 
